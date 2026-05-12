@@ -12,7 +12,7 @@ A solução foi projetada sob a ótica de um **Arquiteto de Soluções**, priori
 Utilizamos o padrão **C4 Model** para garantir clareza em diferentes níveis de abstração:
 
 ### Nível 1: Contexto
-Focado no fluxo de valor. O sistema orquestra a interação entre o passageiro e o motorista, consumindo serviços externos de geolocalização (Google Maps API) e processamento financeiro.
+Focado no fluxo de valor. O sistema orquestra a interação entre o usuário/passageiro e o motorista, consumindo serviços externos de geolocalização (Google Maps API) e processamento financeiro.
 
 ### Nível 2: Contêineres
 Adoção de estratégia **Cloud Native**:
